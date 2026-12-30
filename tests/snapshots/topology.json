@@ -1,0 +1,101 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "label": "access-01",
+      "kind": "named",
+      "management_addresses": [
+        "192.0.2.11",
+        "2001:db8:10::11"
+      ]
+    },
+    {
+      "id": 1,
+      "label": "access-02",
+      "kind": "named",
+      "management_addresses": [
+        "192.0.2.12"
+      ]
+    },
+    {
+      "id": 2,
+      "label": "app-01",
+      "kind": "named",
+      "management_addresses": [
+        "192.0.2.21"
+      ]
+    },
+    {
+      "id": 3,
+      "label": "core-01",
+      "kind": "named",
+      "management_addresses": [
+        "192.0.2.1",
+        "2001:db8:10::1"
+      ]
+    },
+    {
+      "id": 4,
+      "label": "lab-sw-01",
+      "kind": "named",
+      "management_addresses": [
+        "192.0.2.30"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "a": {
+        "node": 0,
+        "port": "Gi1/0/12"
+      },
+      "b": {
+        "node": 2,
+        "port": "enp1s0"
+      },
+      "protocols": [
+        "lldp"
+      ]
+    },
+    {
+      "a": {
+        "node": 0,
+        "port": "Gi1/0/48"
+      },
+      "b": {
+        "node": 3,
+        "port": "Gi1/0/1"
+      },
+      "protocols": [
+        "cdp",
+        "lldp"
+      ]
+    },
+    {
+      "a": {
+        "node": 1,
+        "port": "Gi1/0/12"
+      },
+      "b": {
+        "node": 2,
+        "port": "enp2s0"
+      },
+      "protocols": [
+        "lldp"
+      ]
+    },
+    {
+      "a": {
+        "node": 3,
+        "port": "Gi1/0/2"
+      },
+      "b": {
+        "node": 4,
+        "port": "Fa0/24"
+      },
+      "protocols": [
+        "cdp"
+      ]
+    }
+  ]
+}

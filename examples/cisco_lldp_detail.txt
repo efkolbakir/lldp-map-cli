@@ -1,0 +1,50 @@
+access-01#show lldp neighbors detail
+------------------------------------------------
+Local Intf: Gi1/0/48
+Chassis id: 0200.0000.0001
+Port id: Gi1/0/1
+Port Description: Downlink to access-01
+System Name: core-01
+
+System Description:
+Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_IOSXE),
+Version 17.9.4a, RELEASE SOFTWARE (fc3)
+
+Time remaining: 103 seconds
+System Capabilities: B,R
+Enabled Capabilities: B,R
+Management Addresses:
+    IP: 192.0.2.1
+    IPV6: 2001:DB8:10::1
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    1000baseT(FD)
+    100base-TX(FD)
+    100base-TX(HD)
+Media Attachment Unit type: 30
+Vlan ID: 99
+
+------------------------------------------------
+Local Intf: Gi1/0/12
+Chassis id: 0200.0000.0021
+Port id: enp1s0
+Port Description: Production uplink A
+System Name: app-01
+
+System Description:
+Debian GNU/Linux 12 (bookworm) Linux 6.1.0-18-amd64 x86_64
+
+Time remaining: 116 seconds
+System Capabilities: B,R,W,S
+Enabled Capabilities: S
+Management Addresses:
+    IP: 192.0.2.21
+Auto Negotiation - supported, enabled
+Physical media capabilities:
+    1000baseT(FD)
+    100base-TX(FD)
+Media Attachment Unit type: 30
+Vlan ID: - not advertised
+
+Total entries displayed: 2
+access-01#

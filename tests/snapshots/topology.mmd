@@ -1,0 +1,10 @@
+flowchart LR
+    n0["access-01"]
+    n1["access-02"]
+    n2["app-01"]
+    n3["core-01"]
+    n4["lab-sw-01"]
+    n0 ---|"Gi1/0/12 ↔ enp1s0"| n2
+    n0 ---|"Gi1/0/48 ↔ Gi1/0/1"| n3
+    n1 ---|"Gi1/0/12 ↔ enp2s0"| n2
+    n3 ---|"Gi1/0/2 ↔ Fa0/24"| n4

@@ -1,0 +1,43 @@
+root@app-01:~# lldpctl
+-------------------------------------------------------------------------------
+LLDP neighbors:
+-------------------------------------------------------------------------------
+Interface:    enp1s0, via: LLDP, RID: 1, Time: 0 day, 01:24:17
+  Chassis:
+    ChassisID:    mac 02:00:00:00:00:11
+    SysName:      access-01
+    SysDescr:     Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_LITE_IOSXE),
+                  Version 17.9.4a, RELEASE SOFTWARE (fc3)
+    MgmtIP:       192.0.2.11
+    MgmtIP:       2001:db8:10::11
+    Capability:   Bridge, on
+    Capability:   Router, off
+  Port:
+    PortID:       ifname Gi1/0/12
+    PortDescr:    app-01 uplink A
+    TTL:          120
+    AutoNeg:      supported: yes, enabled: yes
+      Adv:          100Base-TX, HD: yes, FD: yes
+      Adv:          1000Base-T, HD: no, FD: yes
+      MAU oper type: 1000BaseTFD - Four-pair Category 5 UTP, full duplex mode
+  VLAN:         20, pvid: yes
+-------------------------------------------------------------------------------
+Interface:    enp2s0, via: LLDP, RID: 2, Time: 0 day, 01:22:05
+  Chassis:
+    ChassisID:    mac 02:00:00:00:00:12
+    SysName:      access-02
+    SysDescr:     Cisco IOS Software [Cupertino], Catalyst L3 Switch Software (CAT9K_LITE_IOSXE),
+                  Version 17.9.4a, RELEASE SOFTWARE (fc3)
+    MgmtIP:       192.0.2.12
+    Capability:   Bridge, on
+    Capability:   Router, off
+  Port:
+    PortID:       ifname Gi1/0/12
+    PortDescr:    app-01 uplink B
+    TTL:          120
+    AutoNeg:      supported: yes, enabled: yes
+      Adv:          1000Base-T, HD: no, FD: yes
+      MAU oper type: 1000BaseTFD - Four-pair Category 5 UTP, full duplex mode
+  VLAN:         20, pvid: yes
+-------------------------------------------------------------------------------
+root@app-01:~#

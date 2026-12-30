@@ -1,0 +1,14 @@
+graph topology {
+  graph [rankdir=LR, nodesep=0.6, ranksep=1.6];
+  node [shape=box, style=rounded];
+  edge [fontsize=10, labeldistance=2.2];
+  n0 [label="access-01"];
+  n1 [label="access-02"];
+  n2 [label="app-01"];
+  n3 [label="core-01"];
+  n4 [label="lab-sw-01"];
+  n0 -- n2 [taillabel="Gi1/0/12", headlabel="enp1s0"];
+  n0 -- n3 [taillabel="Gi1/0/48", headlabel="Gi1/0/1"];
+  n1 -- n2 [taillabel="Gi1/0/12", headlabel="enp2s0"];
+  n3 -- n4 [taillabel="Gi1/0/2", headlabel="Fa0/24"];
+}

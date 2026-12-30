@@ -1,0 +1,23 @@
+[package]
+name = "lldp-map-cli"
+version = "0.1.0"
+edition = "2024"
+description = "Map and audit Layer 2 networks from offline LLDP and CDP neighbor reports."
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[dependencies.clap]
+version = "4.5"
+default-features = false
+features = ["std", "derive", "help", "usage", "error-context", "suggestions"]
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+expect_used = "deny"
+unwrap_used = "deny"
